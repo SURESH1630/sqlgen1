@@ -1,0 +1,8 @@
+{
+  "name": "SQLGen Pro – Enterprise Natural Language SQL Studio",
+  "description": "Enterprise compiler-based natural language query engine and database workspace featuring an 8-stage translation pipeline, multi-table joins, nested subqueries, and interactive schema visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
